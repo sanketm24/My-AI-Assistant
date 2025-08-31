@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: #000000; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+#logo {
+  width: 200px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+}
+
+h1 {
+  color: rgb(204, 211, 219);
+  font-family: 'Protest Guerrilla', sans-serif;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+#name {
+  color: rgb(206, 103, 103);
+  
+}
+
+#va {
+  color: rgb(76, 40, 237);
+  
+}
+
+#btn {
+  margin-top: 30px;
+  width: auto;
+  background: linear-gradient(to right, rgb(83, 35, 214), rgb(188, 23, 100));
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(83, 35, 214, 0.5);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+#btn:hover {
+  box-shadow: 0 6px 20px rgba(188, 23, 100, 0.6);
+  transform: translateY(-3px);
+  letter-spacing: 1px;
+}
+
+#content {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#voice {
+  width: 60px;
+  height: 60px;
+}
