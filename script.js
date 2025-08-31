@@ -11,7 +11,7 @@ function speak(text) {
   window.speechSynthesis.speak(text_speak);
 }
 
-// Greeting function
+
 function wishMe() {
   let day = new Date();
   let hours = day.getHours();
@@ -25,12 +25,12 @@ function wishMe() {
   }
 }
 
-// On page load greet
+
 window.addEventListener("load", () => {
   wishMe();
 });
 
-// Speech Recognition setup
+
 let SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 let recognition = new SpeechRecognition();
 recognition.continuous = false;
@@ -48,7 +48,7 @@ btn.addEventListener("click", () => {
   recognition.start();
 });
 
-// Command Handler
+
 function takeCommand(message) {
   if (message.includes("hello") || message.includes("hi")) {
     speak("Hello Sir, what can I do for you?");
